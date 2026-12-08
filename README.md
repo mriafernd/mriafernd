@@ -5,7 +5,7 @@ Esse é o meu perfil do GitHub! Sou estudante de Análise e Desenvolvimento de S
 ---
 
 ###  Sobre mim
--  Atualmente estou explorando a área de **Dados e Cloud Computing**.
+-  Atualmente estou explorando a área de **Desenvolvimento, Dados e Cloud Computing**.
 -  Estou aprimorando meus conhecimentos em **Java, Python, SQL, Cloud e Análise de Dados**.
 
 ---
